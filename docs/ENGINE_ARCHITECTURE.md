@@ -74,7 +74,7 @@ operators cover:
 - **Merge join:** traverses sorted inputs while handling duplicate keys.
 
 The planner and hash-join operator are part of the shared framework; the
-portfolio work extends the execution surface around them.
+remaining execution work extends that interface around them.
 
 ## Optimization
 
@@ -115,12 +115,3 @@ The implementation is tested around behavior rather than nominal SQL output
 alone. The suite covers crash recovery, transaction visibility, lock ordering,
 write skew, the Halloween anomaly, join execution, optimizer plans, and B+ tree
 structure.
-
-## Deliberate limits
-
-- The project is single-node and does not implement replication or distributed
-  query execution.
-- The optimizer is intentionally compact and does not model I/O or CPU cost
-  with production-grade detail.
-- SQL parsing and several framework components come from upstream HuaDB.
-- The repository is an educational systems project, not a production DBMS.

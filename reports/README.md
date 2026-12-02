@@ -12,7 +12,3 @@ cases that are difficult to infer from the final code alone.
 | [Query execution](04-query-execution.pdf) | Milestone 4 | Limit/offset, blocking sort, nested-loop join, and merge join |
 | [Query optimization](05-query-optimization.pdf) | Milestone 5 | Predicate normalization, De Morgan rewrites, predicate pushdown, and greedy join ordering |
 | [B+ tree indexing](06-bplus-tree-indexing.pdf) | Milestone 6 | Slotted B+ tree pages, bulk construction, routing keys, leaf links, search, and index scans |
-
-> These reports contain personal identification and implementation details.
-> Keep the repository private unless the relevant course and privacy requirements
-> permit redistribution.
